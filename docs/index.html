@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AulaCerta, projeto de um sistema de gestão de aulas particulares do Grupo V de Engenharia de Software da UFRJ.">
+  <title>AulaCerta — Grupo V</title>
+  <link rel="stylesheet" href="estilos-v2.css">
+</head>
+<body id="inicio">
+  <a class="atalho" href="#conteudo">Ir ao conteúdo</a>
+
+  <header class="topo">
+    <div class="largura barra">
+      <a class="marca" href="#inicio">
+        <span class="sinal" aria-hidden="true"></span>
+        AulaCerta
+      </a>
+      <nav aria-label="Navegação da página">
+        <a href="#proposta">Proposta</a>
+        <a href="#valor">Valor</a>
+        <a href="https://github.com/cecilia-rosa/grupo-v-engenharia-software">Repositório</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="largura" id="conteudo">
+    <section class="abertura" aria-labelledby="titulo">
+      <div class="apresentacao">
+        <h1 id="titulo">Gestão de aulas particulares</h1>
+        <p>Agenda, lembretes por e-mail e pagamentos reunidos em um só lugar para o professor.</p>
+        <a class="botao" href="#proposta">Conhecer a proposta</a>
+      </div>
+
+      <figure class="agenda">
+        <figcaption>Exemplo de agenda semanal</figcaption>
+        <div class="calendario" aria-hidden="true">
+          <span class="dia segunda">Seg</span>
+          <span class="dia terca">Ter</span>
+          <span class="dia quarta">Qua</span>
+          <span class="hora oito">08h</span>
+          <span class="hora nove">09h</span>
+          <span class="hora dez">10h</span>
+          <span class="trilha"></span>
+          <span class="aula matematica">Matemática</span>
+          <span class="aula fisica">Física</span>
+          <span class="aula quimica">Química</span>
+        </div>
+      </figure>
+    </section>
+
+    <section class="secao proposta" id="proposta" aria-labelledby="titulo-proposta">
+      <h2 id="titulo-proposta">Proposta</h2>
+      <div class="texto-proposta">
+        <p>Quem dá aulas particulares, seja de física, matemática, química ou qualquer outra matéria, sabe que a parte de ensinar em si costuma ser a mais tranquila. O problema mora na organização por trás disso. Normalmente o professor combina os horários por WhatsApp, cada aluno num dia e turno diferente, e vai anotando tudo de cabeça ou num caderno, quando não numa planilha que ninguém mais entende depois de um tempo. Com poucos alunos até dá pra levar assim, mas quando a quantidade cresce, começam os problemas: marcar dois alunos no mesmo horário sem perceber, esquecer que combinou de repor uma aula, ou perder o controle de quem já pagou e quem ainda está devendo.</p>
+        <p>Essa parte financeira é um ponto que gera bastante dor de cabeça. Cada aluno pode ter um valor diferente combinado, alguns pagam por aula avulsa e outros por pacote fechado no mês, e não é raro o professor descobrir só depois de muito tempo que alguém ficou devendo várias aulas seguidas, porque não tinha como acompanhar isso de forma organizada. Fora isso, também é comum esquecer de avisar o aluno com antecedência sobre o horário da aula, ou o próprio aluno esquecer e faltar sem avisar.</p>
+        <p>Pensando nisso, o sistema deveria centralizar essa rotina inteira: cadastro dos alunos com a matéria que cada um estuda e o valor combinado, uma agenda que evita marcar dois compromissos no mesmo horário, lembretes automáticos antes de cada aula e um controle simples de quais aulas já foram pagas e quais ainda estão pendentes. A ideia é tirar esse peso da cabeça do professor e substituir o caderno e o WhatsApp por algo que realmente automatize o agendamento e a cobrança, deixando a rotina de dar aulas particulares mais organizada e menos sujeita a erro humano.</p>
+      </div>
+    </section>
+
+    <section class="secao" id="valor" aria-labelledby="titulo-valor">
+      <h2 id="titulo-valor">Pirâmides de valor</h2>
+      <div class="cartoes">
+        <article class="cartao professor">
+          <h3>B2B <span>Professor autônomo</span></h3>
+          <dl>
+            <div><dt>Economia de tempo</dt><dd>Agenda e pagamentos ficam no mesmo lugar.</dd></div>
+            <div><dt>Esforço reduzido</dt><dd>Os lembretes são enviados e reprogramados automaticamente.</dd></div>
+            <div><dt>Redução de risco</dt><dd>O sistema bloqueia horários sobrepostos e registra os pagamentos.</dd></div>
+          </dl>
+        </article>
+        <article class="cartao alunos">
+          <h3>B2C <span>Alunos e responsáveis</span></h3>
+          <dl>
+            <div><dt>Informa</dt><dd>O e-mail confirma a data, o horário e a matéria da aula.</dd></div>
+            <div><dt>Economiza tempo</dt><dd>O aluno encontra o horário no e-mail e o professor consulta o valor combinado.</dd></div>
+            <div><dt>Reduz a ansiedade</dt><dd>O aviso antecipado reduz as dúvidas sobre quando será a aula.</dd></div>
+          </dl>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="largura rodape">
+    <p><strong>Grupo V</strong> · Cecília Rosa e Victor Siqueira</p>
+    <p>UFRJ · EEL873 · 2026/2</p>
+  </footer>
+</body>
+</html>
